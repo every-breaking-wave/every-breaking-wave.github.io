@@ -1,0 +1,61 @@
+media:
+  input: public/img/posts
+  output: /img/posts
+
+content:
+  - name: posts
+    label: 文章 (Posts)
+    type: collection
+    path: src/content/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, pubDatetime, draft]
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: pubDatetime
+        label: 发布时间
+        type: date
+        required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ss"
+      - name: description
+        label: 摘要
+        type: text
+        required: true
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+        default:
+          - 随笔
+      - name: featured
+        label: 置顶推荐
+        type: boolean
+        default: false
+      - name: draft
+        label: 草稿
+        type: boolean
+        default: false
+      - name: body
+        label: 正文
+        type: rich-text
+
+  - name: about
+    label: 关于我 (About)
+    type: file
+    path: src/content/pages/about.md
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: description
+        label: 描述
+        type: string
+      - name: body
+        label: 正文
+        type: rich-text
