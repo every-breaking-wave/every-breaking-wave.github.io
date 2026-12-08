@@ -1,8 +1,7 @@
 ---
-title: "About"
-description: "庐山烟雨浙江潮，未至千般恨不消。"
+title: About
+description: 庐山烟雨浙江潮，未至千般恨不消。
 ---
-
 ## Talk To Me
 
 > 庐山烟雨浙江潮，未至千般恨不消
@@ -11,15 +10,17 @@ description: "庐山烟雨浙江潮，未至千般恨不消。"
 
 ## Just Me
 
-<img src="/img/scenery/about_bg2.jpg" width="400" alt="about_bg2" />
+![about_bg2](/img/scenery/about_bg2.jpg)
 
-> SJTUer，SEer，fgo玩家，gal入门爱好者，ygo退坑选手
+> SJTU软件工程本硕在读，AI Infra方向
+>
+> ex：@Optiver @平头哥
+>
+> 二游玩家，Galgame爱好者，LOL低手
 
 ## The Longest Way ...
 
-<img src="/img/scenery/about_bg4.jpg" width="400" alt="about_bg4" />
-
-> 正在学习算法
+![about_bg4](/img/scenery/about_bg4.jpg)
 
 ## Contact
 
